@@ -1,9 +1,24 @@
-## Hi there 👋
+# Hi, I'm Siran (Iris) Wang 👋
 
-**siranw-4in/siranw-4in** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate studying Economics at the University of Macau.
 
+My research interests lie at the intersection of computational
+social science, behavioral decision-making, and human–AI interaction.
 
-- 📖Econ
-- 😍 🏃🏊🐈
-- 🌟 🐶
+## Research Interests
+
+- Computational Social Science
+- Judgment and Decision-Making
+- Human–AI Interaction
+- Language Models and Semantic Change
+
+## Research Experience
+
+- Investigating historical semantic change using large language models.
+- Designing behavioral experiments on social identity and resource allocation.
+- Exploring how people verify AI-generated information.
+
+## Tools & Methods
+
+Python · Qualtrics · Statistical Analysis · Experimental Design · NLP
 
